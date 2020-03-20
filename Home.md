@@ -14,8 +14,6 @@
 * @Timer 定时任务
 
 ## 重要说明
-此项目只是一个注解式API，有部分实现的抽象类，但是不负责依赖注入等功能的具体实现。
+此项目只是一个注解式API，有部分实现的抽象类，但是不负责依赖注入等功能的具体实现
 
-需要在项目中使用，请配合Maven编译插件使用才能实现完整功能。
-
-关于Maven插件使用，请见 [ipojo-compile](https://github.com/guyi-maple/ipojo-compile.git)
+需要在项目中实现依赖注入等相关功能，请配合Maven编译插件[ipojo-compile](https://github.com/guyi-maple/ipojo-compile.git)
