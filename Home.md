@@ -16,4 +16,4 @@
 ## 重要说明
 此项目只是一个注解式API，有部分实现的抽象类，但是不负责依赖注入等功能的具体实现
 
-需要在项目中实现依赖注入等相关功能，请配合Maven编译插件[ipojo-compile](https://github.com/guyi-maple/ipojo-compile.git)
+需要在项目中实现依赖注入等相关功能，请使用Maven编译插件 [ipojo-compile](https://github.com/guyi-maple/ipojo-compile.git) 编译你的OSGI-Bundle项目 
